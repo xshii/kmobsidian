@@ -1,0 +1,14 @@
+# Obsidian workspace state (personal, changes frequently)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian cache and trash
+.obsidian/cache
+.trash/
+
+# macOS
+.DS_Store
+
+# Dropbox
+.dropbox
+.dropbox.attr
