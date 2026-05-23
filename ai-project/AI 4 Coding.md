@@ -64,6 +64,7 @@
 ---
 
 ## 延伸概念（待整理）
+- [[Context Engineering for Coding Agents]] — 同系列文章，把"概率思维"延伸到上下文工程
 - [[AI-friendly code design]] — Thoughtworks radar 提到的"AI 友好代码"
 - [[Vibe Coding]] — 单独的术语溯源（Karpathy 提出）
 - [[Code Review for AI]] — 与传统 code review 的差异
